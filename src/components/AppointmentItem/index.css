@@ -1,0 +1,42 @@
+/* Write your CSS here */
+.individual-appointment {
+  display: flex;
+  flex-direction: column;
+  border: 2px solid #b5b7c4;
+  border-radius: 10px;
+  height: 120px;
+  width: 250px;
+  background-color: #ffffff;
+}
+
+.individual-app-top-content {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+}
+
+.appointment-name {
+  color: black;
+  font-family: Roboto;
+  font-size: 18px;
+  padding-left: 15px;
+}
+
+button {
+  border: 0px;
+  background-color: #ffffff;
+  margin-right: 10px;
+}
+
+star-img {
+  height: 15px;
+  width: 15px;
+  padding-right: 15px;
+}
+
+.appointment-date {
+  color: #b5b7c4;
+  font-family: Roboto;
+  font-size: 15px;
+  padding-left: 15px;
+}
